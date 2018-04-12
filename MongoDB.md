@@ -6,3 +6,18 @@
 * 启动web页面 http://localhost:27017/ 看服务是否启动(并没神魔用)
 ## mongo可视化工具
 * https://github.com/mrvautin/adminMongo
+## mongo命令
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+## pymongo命令
+* 连接mongo`client = pymongo.MongoClient(host='127.0.0.1', port=27017)` 
+* 操作cr_datadb数据库 `db = client['cr_data']`
+* 操作weibo_wave集合 `coll = db['weibo_wave']`
+* 
+* 
+* 
